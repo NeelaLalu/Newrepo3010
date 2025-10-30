@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-28T19:47:15 IST" name="Suite" finished-at="2025-10-28T19:48:01 IST" duration-ms="46260">
+    <groups>
+    </groups>
+    <test started-at="2025-10-28T19:47:15 IST" name="Test" finished-at="2025-10-28T19:48:01 IST" duration-ms="46260">
+      <class name="testscript.Hometest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testscript.Hometest@3e78b6a5]" started-at="2025-10-28T19:47:15 IST" name="initializebrowser" finished-at="2025-10-28T19:47:58 IST" duration-ms="43272" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyuserisabletosuccessfullyloggedout()[pri:0, instance:testscript.Hometest@3e78b6a5]" started-at="2025-10-28T19:47:58 IST" name="verifyuserisabletosuccessfullyloggedout" description="user is trying to logout" finished-at="2025-10-28T19:48:01 IST" duration-ms="2919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyuserisabletosuccessfullyloggedout -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.Hometest@3e78b6a5]" started-at="2025-10-28T19:48:01 IST" name="driverQuit" finished-at="2025-10-28T19:48:01 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyuserisabletosuccessfullyloggedout status=SUCCESS method=Hometest.verifyuserisabletosuccessfullyloggedout()[pri:0, instance:testscript.Hometest@3e78b6a5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverQuit -->
+      </class> <!-- testscript.Hometest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
